@@ -31,5 +31,4 @@
 - Chelsea Pasaribu (2501020010 — @chelsea9pasaribu-cmyk)
   Peran Utama: Penyusun Slide Presentasi & Koordinator Demo
   Rincian Tugas: Merangkum isi proyek dan hasil pengujian ke dalam slide presentasi yang ringkas serta menyiapkan alur demonstrasi proyek saat sesi presentasi.
-
-File yang Dikerjakan: File slide presentasi (PPT) di dalam folder docs/.
+  File yang Dikerjakan: File slide presentasi (PPT) di dalam folder docs/.
